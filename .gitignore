@@ -1,37 +1,38 @@
-# Examples 1:
-(empty — output nothing)
+```
+# Executables and binaries
+offline-app
 
-# Example 2 (Project with artifacts):
-# Compiled and build artifacts
-*.pyc
+# Dependencies
+node_modules/
+.venv/
+venv/
 __pycache__/
-*.o
-*.obj
+.mypy_cache/
+.pytest_cache/
 dist/
 build/
 target/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-.mypy_cache/
-.pytest_cache/
 .gradle/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# Original rules preserved
+# Logs and cache
 *.log
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
